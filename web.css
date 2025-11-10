@@ -1,0 +1,22 @@
+*,body,html{
+
+    margin: 0;
+    padding: 0;
+box-sizing: border-box;
+
+
+}
+.navbar{
+    height: 84px;
+}
+.background{
+    background-color: #f5f7fa;
+}
+.black{
+    background-color:#263238;
+   
+}
+.color{
+    color:#ffffff; 
+     
+}
