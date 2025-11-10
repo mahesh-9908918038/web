@@ -6,6 +6,9 @@ box-sizing: border-box;
 
 
 }
+ul li{
+    list-style: none;
+}
 .navbar{
     height: 84px;
 }
@@ -19,4 +22,15 @@ box-sizing: border-box;
 .color{
     color:#ffffff; 
      
+}
+
+
+.imageContainer{
+    position: relative;
+}
+.imageCaption{
+    position: absolute;
+    top: 60%;
+
+
 }
