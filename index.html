@@ -17,6 +17,13 @@
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <link rel="stylesheet" href="./assets/css/style.css" />
   </head>
   <body>
@@ -38,7 +45,7 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
           <ul
-            class="navbar-nav mx-auto mb-2 mb-lg-0 d-flex justify-content-around gap-4"
+            class="navbar-nav mx-auto mb-2 mb-lg-0 d-flex p-4 p-md-0 justify-content-around gap-4"
           >
             <li class="nav-item">
               <a class="nav-link active" aria-current="page" href="#">Home</a>
@@ -67,9 +74,9 @@
           </ul>
 
           <div class="d-flex justify-content-center align-items-center gap-3">
-            <a class="nav-link text-success" href="#">Login</a>
+            <a class="nav-link text-success d-none d-md-block " href="#">Login</a>
 
-            <button class="btn btn-success" type="submit" text-success>
+            <button class="btn btn-success d-none d-md-block " type="submit" text-success>
               Sign in
             </button>
           </div>
@@ -77,22 +84,31 @@
       </div>
     </nav>
     <section class="background py-5">
-      <div class="d-flex justify-content-center align-items-center py-4">
-        <div class="w-50 h-100">
-          <h1 class="display-4 fw-medium">
-            Lessons and insights <br /><span class="text-success"
-              >from 8 years</span
-            >
-          </h1>
-          <p class="text-secondary my-4">
-            Where to grow your business as a photographer: site or social media?
-          </p>
-          <button class="btn btn-success btn-lg px-4 py-2" type="submit">
-            Register
-          </button>
-        </div>
-        <div class="width50%">
-          <img src="./assets/images/indux.png" alt="head " />
+      <div class="container">
+        <div
+          class="d-flex justify-content-center align-items-center py-0 py-md-4 flex-column flex-md-row gap-4"
+        >
+          <div class="w-100 h-100 order-2 order-md-1">
+            <h1 class="display-4 fw-medium">
+              Lessons and insights <br /><span class="text-success"
+                >from 8 years</span
+              >
+            </h1>
+            <p class="text-secondary my-4">
+              Where to grow your business as a photographer: site or social
+              media?
+            </p>
+            <button class="btn btn-success btn-lg px-4 py-2" type="submit">
+              Register
+            </button>
+          </div>
+          <div class="w-50 w-md-100 h-100 order-1 order-md-2">
+            <img
+              src="./assets/images/indux.png"
+              alt="head "
+              class="w-100 h-100"
+            />
+          </div>
         </div>
       </div>
     </section>
@@ -103,7 +119,7 @@
           We have been working with some Fortune 500+ clients
         </p>
         <div
-          class="clientlogo d-flex justify-content-around align-items-center py-5"
+          class="clientlogo d-flex justify-content-around align-items-center py-5 gap-1"
         >
           <img src="./assets/images/Logo (3).png" alt="logo" />
           <img src="./assets/images/Logo (4).png" alt="logo" />
@@ -126,9 +142,11 @@
     </section>
     <section>
       <div class="container">
-        <div class="d-flex justify-content-around align-items-center gap-5">
+        <div
+          class="d-flex justify-content-around align-items-center gap-5 flex-column flex-md-row"
+        >
           <div
-            class="d-flex flex-column justify-content-center align-items-center gap-3 text-center shadow-sm p-5 rounded-4"
+            class="d-flex flex-column justify-content-center align-items-center gap-3 text-center shadow-sm p-3 p-md-5 rounded-4"
           >
             <img src="./assets/images/Icon.png" alt="iconicon" />
             <h2 class="fw-bold">Membership Organisations</h2>
@@ -139,7 +157,7 @@
             </p>
           </div>
           <div
-            class="d-flex flex-column justify-content-center align-items-center gap-3 text-center shadow-sm p-5 rounded-4"
+            class="d-flex flex-column justify-content-center align-items-center gap-3 text-center shadow-sm p-3 p-md-5 rounded-4"
           >
             <img src="./assets/images/Icon (4).png" alt="icon" />
             <h2 class="fw-bold">National Associations</h2>
@@ -150,7 +168,7 @@
             </p>
           </div>
           <div
-            class="d-flex flex-column justify-content-center align-items-center gap-3 text-center shadow-sm p-5 rounded-4"
+            class="d-flex flex-column justify-content-center align-items-center gap-3 text-center shadow-sm p-3 p-md-5 rounded-4"
           >
             <img src="./assets/images/Icon (3).png" alt="icon" />
             <h2 class="fw-bold">Clubs And Groups</h2>
@@ -163,31 +181,35 @@
       </div>
     </section>
     <section>
-      <div class="d-flex justify-content-center align-items-center py-4">
-        <div class="w-50 h-100">
-          <img src="./assets/images/indux2.png" alt="" />
-        </div>
-        <div class="w-50 h-100">
-          <h1>The unseen of spending three years at Pixelgrade</h1>
-          <p class="text-secondary my-4">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit
-            amet justo ipsum. Sed accumsan quam vitae est varius fringilla.
-            Pellentesque placerat vestibulum lorem sed porta. Nullam mattis
-            tristique iaculis. Nullam pulvinar sit amet risus pretium auctor.
-            Etiam quis massa pulvinar, aliquam quam vitae, tempus sem. Donec
-            elementum pulvinar odio.
-          </p>
-          <button class="btn btn-success btn-lg w-50 h-100" type="submit">
-            Learn more
-          </button>
+      <div class="container">
+        <div
+          class="d-flex justify-content-center align-items-center py-4 flex-column flex-md-row"
+        >
+          <div class="w-100 h-100">
+            <img src="./assets/images/indux2.png" alt="" class="w-100 h-100" />
+          </div>
+          <div class="w-100 h-100">
+            <h1>The unseen of spending three years at Pixelgrade</h1>
+            <p class="text-secondary my-4">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit
+              amet justo ipsum. Sed accumsan quam vitae est varius fringilla.
+              Pellentesque placerat vestibulum lorem sed porta. Nullam mattis
+              tristique iaculis. Nullam pulvinar sit amet risus pretium auctor.
+              Etiam quis massa pulvinar, aliquam quam vitae, tempus sem. Donec
+              elementum pulvinar odio.
+            </p>
+            <button class="btn btn-success btn-lg w-50 h-100" type="submit">
+              Learn more
+            </button>
+          </div>
         </div>
       </div>
     </section>
     <section class="background py-5">
       <div
-        class="container d-flex justify-content-space-around align-items-center py-3"
+        class="container d-flex justify-content-space-around align-items-center py-3 flex-column flex-md-row gap-3"
       >
-        <div class="w-50 h-100">
+        <div class="w-100 h-100">
           <h1>
             Helping a local <br />
             <span class="text-success"> business reinvent itself</span>
@@ -196,9 +218,9 @@
             We reached here with our hard work and dedication
           </p>
         </div>
-        <div class="w-50 h-100 row">
+        <div class="w-100 h-100 row">
           <div
-            class="d-flex justify-content-start align-items-center gap-3 col-lg-6"
+            class="d-flex justify-content-start align-items-center gap-3 col-6"
           >
             <img src="./assets/images/membersIcon.png" alt="membersIcon" />
             <div class="d-flex flex-column">
@@ -207,7 +229,7 @@
             </div>
           </div>
           <div
-            class="d-flex justify-content-start align-items-center gap-3 col-lg-6"
+            class="d-flex justify-content-start align-items-center gap-3 col-6"
           >
             <img src="./assets/images/clubIcon.png" alt="membersIcon" />
             <div class="d-flex flex-column">
@@ -216,7 +238,7 @@
             </div>
           </div>
           <div
-            class="d-flex justify-content-start align-items-center gap-3 col-lg-6"
+            class="d-flex justify-content-start align-items-center gap-3 col-6"
           >
             <img
               src="./assets/images/eventBookingsIcon.png"
@@ -228,7 +250,7 @@
             </div>
           </div>
           <div
-            class="d-flex justify-content-start align-items-center gap-3 col-lg-6"
+            class="d-flex justify-content-start align-items-center gap-3 col-6"
           >
             <img src="./assets/images/paymentsIcon.png" alt="membersIcon" />
             <div class="d-flex flex-column">
@@ -243,13 +265,13 @@
     <section>
       <div class="container">
         <div
-          class="d-flex justify-content-around align-items-center py-4 gap-5"
+          class="d-flex justify-content-around align-items-center py-4 gap-5 flex-column flex-md-row"
         >
-          <div>
-            <img src="./assets/images/image.png" alt="" />
+          <div class="w-50 w-md-100 h-100">
+            <img src="./assets/images/image.png" alt=""  class="w-100 h-100"/>
           </div>
           <div
-            class="d-flex flex-column justify-content-start align-items-start"
+            class="d-flex flex-column justify-content-start align-items-start w-100 h-100"
           >
             <h1>How to design your site footer like we did</h1>
             <p class="text-secondary my-4">
@@ -271,58 +293,69 @@
       </div>
     </section>
     <section class="d-flex justify-content-center align-items-center">
-      <div class="d-flex justify-content-center align-items-center gap-5 py-4">
-        <div class="w-40 h-100">
-          <img src="./assets/images/image 9.png" alt="" />
-        </div>
-        <div class="w-50 h-100">
-          <p class="text-secondary my-4">
-            Maecenas dignissim justo eget nulla rutrum molestie. Maecenas
-            lobortis sem dui, vel rutrum risus tincidunt ullamcorper. Proin eu
-            enim metus. Vivamus sed libero ornare, tristique quam in, gravida
-            enim. Nullam ut molestie arcu, at hendrerit elit. Morbi laoreet elit
-            at ligula molestie, nec molestie mi blandit. Suspendisse cursus
-            tellus sed augue ultrices, quis tristique nulla sodales. Suspendisse
-            eget lorem eu turpis vestibulum pretium. Suspendisse potenti.
-            Quisque malesuada enim sapien, vitae placerat ante feugiat eget.
-            Quisque vulputate odio neque, eget efficitur libero condimentum id.
-            Curabitur id nibh id sem dignissim finibus ac sit amet magna.
-          </p>
-          <h3 class="text-success">Tim Smith</h3>
-          <p class="text-secondary my-4">
-            British Dragon Boat Racing Association
-          </p>
-          <div class="d-flex justify-content-around align-items-center">
-            <img src="./assets/images/Logo (10).png" alt="logo" />
-            <img src="./assets/images/Logo (11).png" alt="logo" />
-            <img src="./assets/images/Logo (12).png" alt="logo" />
-            <img src="./assets/images/Logo (6).png" alt="logo" />
-            <img src="./assets/images/Logo (7).png" alt="logo" />
-            <a href="#" class="text-success text-decoration-none fs-5">
-              Meet all Customers
-              <img src="./assets/images/arrowRight.png" alt=""
-            /></a>
+      <div class="container">
+        <div
+          class="d-flex justify-content-center align-items-center gap-5 py-4 flex-column flex-md-row"
+        >
+          <div class="w-100 h-100">
+            <img src="./assets/images/image 9.png" alt="" />
+          </div>
+          <div class="w-100 h-100">
+            <p class="text-secondary my-4">
+              Maecenas dignissim justo eget nulla rutrum molestie. Maecenas
+              lobortis sem dui, vel rutrum risus tincidunt ullamcorper. Proin eu
+              enim metus. Vivamus sed libero ornare, tristique quam in, gravida
+              enim. Nullam ut molestie arcu, at hendrerit elit. Morbi laoreet
+              elit at ligula molestie, nec molestie mi blandit. Suspendisse
+              cursus tellus sed augue ultrices, quis tristique nulla sodales.
+              Suspendisse eget lorem eu turpis vestibulum pretium. Suspendisse
+              potenti. Quisque malesuada enim sapien, vitae placerat ante
+              feugiat eget. Quisque vulputate odio neque, eget efficitur libero
+              condimentum id. Curabitur id nibh id sem dignissim finibus ac sit
+              amet magna.
+            </p>
+            <h3 class="text-success">Tim Smith</h3>
+            <p class="text-secondary my-4">
+              British Dragon Boat Racing Association
+            </p>
+            <div
+              class="d-flex justify-content-around align-items-center flex-column flex-md-row gap-3"
+            >
+              <div
+                class="d-flex justify-content-between gap-3 align-items-center"
+              >
+                <img src="./assets/images/Logo (10).png" alt="logo" />
+                <img src="./assets/images/Logo (11).png" alt="logo" />
+                <img src="./assets/images/Logo (12).png" alt="logo" />
+                <img src="./assets/images/Logo (6).png" alt="logo" />
+                <img src="./assets/images/Logo (7).png" alt="logo" />
+              </div>
+
+              <a href="#" class="text-success text-decoration-none fs-5">
+                Meet all Customers
+                <img src="./assets/images/arrowRight.png" alt=""
+              /></a>
+            </div>
           </div>
         </div>
       </div>
     </section>
     <section class="py-5">
       <div class="container">
-        <h1 class="text-center">Caring is the new marketing</h1>
+        <h1 class="text-center fw-medium">Caring is the new marketing</h1>
         <p class="text-center">
           The Nexcent blog is the best place to read about the latest membership
-          insights,<br />
-          trends and more. See who's joining the community, read about how our
-          community <br />
-          are increasing their membership income and lot's more.​
+          insights, trends and more. See who's joining the community, read about
+          how our community are increasing their membership income and lot's
+          more.​
         </p>
       </div>
     </section>
     <section
-      class="d-flex justify-content-center align-items-center gap-3 py-4"
+      class="d-flex justify-content-center align-items-center gap-5 gap-md-3 py-4 flex-column flex-md-row"
     >
       <div class="d-flex flex-column imageContainer">
-        <img src="./assets/images/image 18.png" alt="head" />
+        <img src="./assets/images/image 18.png" alt="head" class="w-100 h-100" />
 
         <div
           class="background text-center p-3 rounded-3 shadow-md imageCaption"
@@ -337,7 +370,7 @@
         </div>
       </div>
       <div class="d-flex flex-column imageContainer">
-        <img src="./assets/images/image 18.png" alt="head" />
+        <img src="./assets/images/image 18.png" alt="head" class="w-100 h-100" />
 
         <div
           class="background text-center p-3 rounded-3 shadow-md imageCaption"
@@ -352,7 +385,7 @@
         </div>
       </div>
       <div class="d-flex flex-column imageContainer">
-        <img src="./assets/images/image 18.png" alt="head" />
+        <img src="./assets/images/image 18.png" alt="head" class="w-100 h-100" />
 
         <div
           class="background text-center p-3 rounded-3 shadow-md imageCaption"
@@ -366,8 +399,6 @@
           /></a>
         </div>
       </div>
-      <!-- <img src="./assets/images/image 19.png" alt="head" />
-      <img src="./assets/images/image 20.png" alt="head" /> -->
     </section>
     <section class="py-5">
       <div class="text-center">
@@ -385,43 +416,58 @@
     </section>
     <footer class="bg-dark py-5">
       <div class="color py-5">
-        <div class="d-flex justify-content-around align-items-center">
-          <div>
-            <img src="./assets/images/down.png" alt="head"  width="170"/>
-            <p class="py-4">
-              Copyright © 2020 Nexcent ltd. <br />
-              All rights reserved
-            </p>
-            <div class="list">
-              <img src="./assets/images/down2.png" alt="" />
+        <div class="container">
+          <div class="row align-items-center" >
+            <div class="col-12 col-lg-3">
+              <img src="./assets/images/down.png" alt="head" width="170" />
+              <p class="py-4">
+                Copyright © 2020 Nexcent ltd. <br />
+                All rights reserved
+              </p>
+              <div
+                class="d-flex justify-content-start gap-3 align-items-center"
+              >
+                <div class="bg-dark rounded-circle p-1">
+                  <i class="fa-brands fa-instagram fs-4 text-white"></i>
+                </div>
+                <div class="bg-dark rounded-circle p-1">
+                  <i class="fa-brands fa-x-twitter fs-4 text-white"></i>
+                </div>
+                <div class="bg-dark rounded-circle p-1">
+                  <i class="fa-solid fa-basketball fs-4 text-white"></i>
+                </div>
+                <div class="bg-dark rounded-circle p-1">
+                  <i class="fa-brands fa-youtube fs-4 text-white"></i>
+                </div>
+              </div>
             </div>
-          </div>
 
-          <div>
-            <h3>company</h3>
-            <p>about us</p>
-            <p>Blog</p>
-            <p>Contact us</p>
-            <p>Pricing</p>
-            <p>Testimonials</p>
-          </div>
-          <div>
-            <h3>Support</h3>
-            <p>Help center</p>
-            <p>Terms of service</p>
-            <p>Legal</p>
-            <p>Privacy policy</p>
-            <p>Status</p>
-          </div>
-          <div>
-            <h3 class="py-5">Stay up to date</h3>
-            <input
-              type="email"
-              class="form-control bg-secondary-subtle"
-              id="exampleInputEmail1"
-              placeholder="Your email address "
-              aria-describedby="emailHelp"
-            />
+            <div class="col-6 col-lg-3 my-4 my-md-0">
+              <h3>company</h3>
+              <p>about us</p>
+              <p>Blog</p>
+              <p>Contact us</p>
+              <p>Pricing</p>
+              <p>Testimonials</p>
+            </div>
+            <div class="col-6 col-lg-3 my-4 my-md-0">
+              <h3>Support</h3>
+              <p>Help center</p>
+              <p>Terms of service</p>
+              <p>Legal</p>
+              <p>Privacy policy</p>
+              <p>Status</p>
+            </div>
+            <div class="col-12 col-lg-3">
+              <h3 class="py-5">Stay up to date</h3>
+              <input
+                type="email"
+                class="form-control bg-secondary-subtle"
+                id="exampleInputEmail1"
+                placeholder="Your email address "
+                aria-describedby="emailHelp"
+              />
+            </div>
           </div>
         </div>
       </div>

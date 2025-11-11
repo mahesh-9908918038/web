@@ -1,36 +1,51 @@
-*,body,html{
+*,
+body,
+html {
 
     margin: 0;
     padding: 0;
-box-sizing: border-box;
+    box-sizing: border-box;
 
 
 }
-ul li{
+
+ul li {
     list-style: none;
 }
-.navbar{
+
+.navbar {
     height: 84px;
 }
-.background{
+
+.background {
     background-color: #f5f7fa;
 }
-.black{
-    background-color:#263238;
-   
+
+.black {
+    background-color: #263238;
+
 }
-.color{
-    color:#ffffff; 
-     
+
+.color {
+    color: #ffffff;
+
 }
 
 
-.imageContainer{
+.imageContainer {
     position: relative;
 }
-.imageCaption{
+
+.imageCaption {
     position: absolute;
     top: 60%;
 
+
+}
+
+@media only screen and (max-width: 480px) {
+    .navbar-collapse{
+        background-color: #ffffff !important;
+    }
 
 }
